@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marife Kütüphanesi — Arapça ve Osmanlıca Sözlükler</title>
+<meta name="description" content="Marife uygulamasının Arapça (173.592 madde) ve Osmanlıca Risale-i Nur (99.905 madde) sözlükleri; harekeli yazımı, güçlü ve yardımcı anlamları, çoğul/mastar notları ve örnek cümleleriyle aranabilir çevrimiçi kütüphane.">
+<meta name="theme-color" content="#0c3228">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/playfair-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/noorehira.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('marife-theme');
+    if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t;
+  } catch (e) {}
+})();
+</script>
+</head>
+<body class="home-page" data-base="">
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="index.html" aria-label="Marife Kütüphanesi ana sayfa">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 6.5C10 4.8 7 4.5 3.5 5v12.5c3.5-.5 6.5-.2 8.5 1.5 2-1.7 5-2 8.5-1.5V5c-3.5-.5-6.5-.2-8.5 1.5Z"/><path d="M12 6.5V19"/><path d="M6 9.2c1.3-.1 2.4 0 3.4.4M6 12.2c1.3-.1 2.4 0 3.4.4M14.6 9.6c1-.4 2.1-.5 3.4-.4M14.6 12.6c1-.4 2.1-.5 3.4-.4"/></svg>
+      </span>
+      <span class="brand-text"><strong>Marife</strong><small>Kütüphanesi</small></span>
+    </a>
+    <nav class="topnav" aria-label="Kitaplık">
+      <a href="index.html" class="active" aria-current="page">Kitaplık</a>
+      <a href="arapca/index.html">Arapça Sözlük</a>
+      <a href="osmanlica/index.html">Osmanlıca Sözlüğü</a>
+    </nav>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" id="randomBtnHome" title="Rastgele madde aç" aria-label="Rastgele madde aç">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7h3.2c4.8 0 5.8 10 10.6 10h3.2M17.5 14l3 3-3 3M3.5 17h3.2c1.5 0 2.7-1 3.8-2.5M14.5 9.5C15.4 8 16.3 7 17.3 7h3.2M17.5 4l3 3-3 3"/></svg>
+        <span class="btn-label">Rastgele</span>
+      </button>
+      <button type="button" class="icon-btn theme-toggle" data-theme-toggle title="Koyu temaya geç" aria-label="Koyu temaya geç">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.2M12 19v2.2M4.8 4.8l1.5 1.5M17.7 17.7l1.5 1.5M2.8 12H5M19 12h2.2M4.8 19.2l1.5-1.5M17.7 6.3l1.5-1.5"/></svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2Z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="home-hero container" aria-labelledby="heroTitle">
+    <div>
+      <p class="eyebrow">Marife Kütüphanesi · İki Sözlük</p>
+      <h1 id="heroTitle">Kelimelerin izinde,<br><em>özgün sayfalarıyla.</em></h1>
+      <p class="hero-lead">Marife uygulamasının <b>Arapça</b> ve <b>Osmanlıca</b> sözlükleri artık tarayıcınızda: <b>273.497 madde</b>; harekeli yazımı, güçlü ve yardımcı anlamları, çoğul/mastar notları ve örnek cümleleriyle aranabilir bir kütüphanede.</p>
+      <form class="search-form" id="globalSearch" role="search" autocomplete="off" action="#" novalidate>
+        <span class="search-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </span>
+        <label class="sr-only" for="globalQuery">İki sözlükte birden ara</label>
+        <input id="globalQuery" name="q" type="search" placeholder="İki sözlükte ara: yüz, kalp, nur, marifet…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+        <button type="button" class="icon-clear" id="clearSearch" hidden aria-label="Aramayı temizle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+        <button type="submit" class="search-submit">Ara</button>
+      </form>
+      <p class="search-help" id="searchHelp">Yazdıkça arar; <b>Türkçe aksanlar</b> ve <b>Arapça harekeler</b> kendiliğinden sadeleşir. <b>Ctrl K</b> ile arama kutusuna dönün.</p>
+      <div class="quick-row" aria-label="Önerilen aramalar">
+        <span class="quick-label">Deneyin</span>
+        <button type="button" class="quick-chip" data-q="yüz">yüz</button>
+        <button type="button" class="quick-chip" data-q="kalp">kalp</button>
+        <button type="button" class="quick-chip" data-q="marifet">marifet</button>
+        <button type="button" class="quick-chip" data-q="hüzün">hüzün</button>
+        <button type="button" class="quick-chip" data-q="aşk">aşk</button>
+        <button type="button" class="quick-chip ar" data-q="نور">نور</button>
+        <button type="button" class="quick-chip ar" data-q="علم">علم</button>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <span class="hero-glow" aria-hidden="true"></span>
+      <a class="book-cover hero-cover cover-arapca" data-book="arapca" href="arapca/index.html" aria-label="Arapça Sözlük'ü aç">
+        <span class="cover-kicker">Kitap I · Arapça</span>
+        <span class="cover-glyph" aria-hidden="true">ض</span>
+        <span class="cover-name"><strong>Arapça Sözlük</strong><span>Arapça – Türkçe</span></span>
+      </a>
+      <a class="book-cover hero-cover cover-osmanlica" data-book="osmanlica" href="osmanlica/index.html" aria-label="Osmanlıca Risale-i Nur Sözlüğü'nü aç">
+        <span class="cover-kicker">Kitap II · Osmanlıca</span>
+        <span class="cover-glyph" aria-hidden="true">ع</span>
+        <span class="cover-name"><strong>Risale-i Nur Sözlüğü</strong><span>Osmanlıca – Türkçe</span></span>
+      </a>
+      <div class="hero-note"><b>273.497</b><span>arşiv maddesi</span></div>
+    </div>
+  </section>
+
+  <div class="search-results container" id="searchPanel" hidden></div>
+
+  <div id="homeDefault">
+    <section class="container" aria-label="Kütüphane istatistikleri">
+      <div class="stats-strip">
+        <div class="stat">
+          <span class="stat-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 6.5C10 4.8 7 4.5 3.5 5v12.5c3.5-.5 6.5-.2 8.5 1.5 2-1.7 5-2 8.5-1.5V5c-3.5-.5-6.5-.2-8.5 1.5Z"/><path d="M12 6.5V19"/><path d="M6 9.2c1.3-.1 2.4 0 3.4.4M6 12.2c1.3-.1 2.4 0 3.4.4M14.6 9.6c1-.4 2.1-.5 3.4-.4M14.6 12.6c1-.4 2.1-.5 3.4-.4"/></svg></span>
+          <div><b>273.497</b><span>Toplam madde</span></div>
+        </div>
+        <div class="stat">
+          <span class="stat-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m12 3.5 8.5 4.4L12 12.3 3.5 7.9 12 3.5Z"/><path d="m4.5 12 7.5 4 7.5-4M4.5 16.2l7.5 4 7.5-4"/></svg></span>
+          <div><b>5.583</b><span>Örnek cümle</span></div>
+        </div>
+        <div class="stat">
+          <span class="stat-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 19.5V5.2c0-.7.5-1.2 1.2-1.2h4.1c.7 0 1.2.5 1.2 1.2v14.3M10.5 19.5V7.2c0-.7.5-1.2 1.2-1.2h4.3c.7 0 1.2.5 1.2 1.2v12.3M17.2 8.5l2.6-.5c.6-.1 1.2.4 1.3 1l1 10.5M3 19.5h19"/></svg></span>
+          <div><b>2</b><span>Sözlük kitabı</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shelf container" aria-labelledby="shelfTitle">
+      <div class="section-head">
+        <p class="eyebrow">Kitaplık</p>
+        <h2 id="shelfTitle">İki sözlük, tek arama.</h2>
+        <p>Her kitap kendi alfabesiyle ve özgün madde sırasıyla açılır. Yüz binlerce maddenin tamamı cihazınızda aranır; yazım, anlam düzeni ve örnekler korunur.</p>
+      </div>
+
+      <div class="books-grid">
+        <article class="book-card" data-book="arapca">
+          <a class="book-cover" data-book="arapca" href="arapca/index.html" aria-label="Arapça Sözlük'ü aç">
+            <span class="cover-kicker">KİTAP I</span>
+            <span class="cover-glyph" aria-hidden="true">ض</span>
+            <span class="cover-name"><strong>Arapça Sözlük</strong><span>Arapça – Türkçe</span></span>
+          </a>
+          <div class="book-card-body">
+            <p class="book-kicker">Arapça – Türkçe</p>
+            <h3>Arapça Sözlük</h3>
+            <p class="book-desc">Vocalizasyonu korunmuş Arapça maddeler; güçlü ve yardımcı anlamlar, çoğul ve mastar notları, örnek cümleler.</p>
+            <ul class="book-facts">
+              <li>173.592 madde</li>
+              <li>5.583 örnek cümle</li>
+              <li>29 harf başlığı</li>
+            </ul>
+            <div class="letter-preview" aria-hidden="true">
+              <span>ا</span><span>ب</span><span>ت</span><span>ث</span><span>ج</span><span>ح</span><span>خ</span><span>د</span><span class="more">+21 harf</span>
+            </div>
+            <div class="book-actions">
+              <a class="btn btn-primary" href="arapca/index.html">Kitabı aç
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <button type="button" class="btn btn-ghost" data-search-book="arapca">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                Bu kitapta ara
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-book="osmanlica">
+          <a class="book-cover" data-book="osmanlica" href="osmanlica/index.html" aria-label="Osmanlıca Risale-i Nur Sözlüğü'nü aç">
+            <span class="cover-kicker">KİTAP II</span>
+            <span class="cover-glyph" aria-hidden="true">ع</span>
+            <span class="cover-name"><strong>Risale-i Nur Sözlüğü</strong><span>Osmanlıca – Türkçe</span></span>
+          </a>
+          <div class="book-card-body">
+            <p class="book-kicker">Osmanlıca – Türkçe</p>
+            <h3>Osmanlıca Risale-i Nur Sözlüğü</h3>
+            <p class="book-desc">Risale-i Nur külliyatının kelime hazinesinden derlenen Osmanlıca maddeler; Latin okunuşu, Arapça yazılışı ve ayrıntılı anlamlarıyla.</p>
+            <ul class="book-facts">
+              <li>99.905 madde</li>
+              <li>30 harf başlığı</li>
+              <li>Latin okunuş + Arapça yazılış</li>
+            </ul>
+            <div class="letter-preview" aria-hidden="true">
+              <span class="lat">A</span><span class="lat">B</span><span class="lat">C</span><span class="lat">Ç</span><span class="lat">D</span><span class="lat">E</span><span class="lat">F</span><span class="lat">G</span><span class="more">+22 harf</span>
+            </div>
+            <div class="book-actions">
+              <a class="btn btn-primary" href="osmanlica/index.html">Kitabı aç
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <button type="button" class="btn btn-ghost" data-search-book="osmanlica">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                Bu kitapta ara
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="features container" aria-label="Öne çıkanlar">
+      <article class="feature">
+        <span class="feature-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+        <div>
+          <h3>Hoşgörülü arama</h3>
+          <p>Türkçe aksanlar, Arapça harekeler ve yazım farkları kendiliğinden sadeleşir. İki kitap birden taranır; sonuçlar birebir eşleşmeden başlayarak sıralanır.</p>
+        </div>
+      </article>
+      <article class="feature">
+        <span class="feature-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 6.5C10 4.8 7 4.5 3.5 5v12.5c3.5-.5 6.5-.2 8.5 1.5 2-1.7 5-2 8.5-1.5V5c-3.5-.5-6.5-.2-8.5 1.5Z"/><path d="M12 6.5V19"/></svg></span>
+        <div>
+          <h3>Özgün mizanpaj</h3>
+          <p>Madde başlığı, çoğul/mastar bilgisi, sıralı güçlü anlamlar, numaralı yardımcı anlamlar, iç içe alt listeler ve örnek cümleler özgün düzeniyle okunur.</p>
+        </div>
+      </article>
+      <article class="feature">
+        <span class="feature-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2"/></svg></span>
+        <div>
+          <h3>Cihazınızda, gizli</h3>
+          <p>Dizinler sıkıştırılmış olarak bir kez indirilir, arama tamamen tarayıcınızda yapılır. Sorgularınız hiçbir sunucuya gönderilmez.</p>
+        </div>
+      </article>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a class="footer-brand" href="index.html">
+      <span class="mini-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 6.5C10 4.8 7 4.5 3.5 5v12.5c3.5-.5 6.5-.2 8.5 1.5 2-1.7 5-2 8.5-1.5V5c-3.5-.5-6.5-.2-8.5 1.5Z"/><path d="M12 6.5V19"/></svg></span>
+      Marife Kütüphanesi
+    </a>
+    <nav class="footer-links" aria-label="Alt bağlantılar">
+      <a href="arapca/index.html">Arapça Sözlük</a>
+      <a href="osmanlica/index.html">Osmanlıca Sözlüğü</a>
+      <a href="index.html">Kitaplık</a>
+    </nav>
+    <p class="footer-note"><b>Kaynak:</b> Marife uygulamasının özgün sözlük veritabanları — Arapça 173.592 madde (5.583 örnek cümle) ve Osmanlıca 99.905 madde. Maddeler özgün sıraları ve yazımları korunarak statik bir kütüphaneye dönüştürüldü; tüm arama ve okuma işlemleri tarayıcınızda yapılır.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/vendor/fflate.min.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
