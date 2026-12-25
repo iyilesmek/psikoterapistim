@@ -1005,6 +1005,8 @@ body.modal-open { overflow: hidden; }
 
   .home-hero { padding-top: 30px; }
   .home-hero h1 { font-size: clamp(38px, 10.4vw, 56px); margin-bottom: 16px; }
+  .home-page.is-searching .home-hero { padding-top: 18px; padding-bottom: 6px; }
+  .home-page.is-searching .home-hero h1 { font-size: clamp(25px, 7.2vw, 34px); margin-bottom: 12px; line-height: 1.08; }
   .hero-lead { font-size: 15px; line-height: 1.65; margin-bottom: 22px; }
   .hero-visual { height: 326px; }
   .hero-cover { width: 160px; height: 230px; padding: 13px 11px 14px 16px; }
@@ -1159,6 +1161,13 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 380px) {
   .brand-text strong { font-size: 16px; }
   .home-hero h1 { font-size: 35px; }
+  .hero-visual { height: 306px; }
+  .hero-cover { width: 134px; height: 196px; }
+  .hero-cover.cover-arapca { left: calc(50% - 132px); top: 26px; }
+  .hero-cover.cover-osmanlica { left: calc(50% - 4px); top: 42px; }
+  .hero-cover .cover-glyph { font-size: 48px; }
+  .hero-cover .cover-name strong { font-size: 13px; }
+  .hero-cover .cover-kicker { font-size: 7px; letter-spacing: .14em; }
   .book-actions .btn { flex: 1 1 100%; }
 }
 
